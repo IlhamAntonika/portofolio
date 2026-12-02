@@ -126,6 +126,21 @@ if (observedSections.length > 0) {
   observedSections.forEach((section) => sectionObserver.observe(section));
 }
 
+const aboutSection = document.getElementById("about");
+window.addEventListener(
+  "scroll",
+  () => {
+    if (!aboutSection) return;
+    if (aboutSection.getBoundingClientRect().top > window.innerHeight * 0.5) {
+      navLinks.forEach((link) => {
+        link.classList.remove("is-active");
+        link.removeAttribute("aria-current");
+      });
+    }
+  },
+  { passive: true }
+);
+
 const filterButtons = Array.from(document.querySelectorAll(".filter"));
 const projectCards = Array.from(document.querySelectorAll(".project"));
 
