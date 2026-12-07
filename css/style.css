@@ -881,6 +881,12 @@ svg {
   font-weight: 500;
 }
 
+.account-note__copy a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .account-note__links {
   display: flex;
   flex-direction: column;
@@ -1190,6 +1196,55 @@ svg {
 }
 
 .sima-mark small {
+  margin-top: 7px;
+  font-family: var(--font-mono);
+  font-size: 0.52rem;
+  letter-spacing: 0.14em;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.cover--toncell {
+  background: #0c1614;
+}
+
+.cover--portfolio {
+  background: #101418;
+}
+
+.cover--toncell img,
+.cover--portfolio img {
+  filter: saturate(0.95);
+}
+
+.toncell-mark,
+.portfolio-mark {
+  position: absolute;
+  left: 28px;
+  bottom: 24px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  line-height: 1;
+}
+
+.toncell-mark span,
+.portfolio-mark span {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.24em;
+  color: #7ef0c8;
+}
+
+.toncell-mark strong,
+.portfolio-mark strong {
+  margin-top: 6px;
+  font-size: clamp(1.5rem, 3.3vw, 2.4rem);
+  letter-spacing: -0.04em;
+}
+
+.toncell-mark small,
+.portfolio-mark small {
   margin-top: 7px;
   font-family: var(--font-mono);
   font-size: 0.52rem;
@@ -1554,6 +1609,14 @@ svg {
   width: 17px;
   height: 17px;
   fill: currentColor;
+}
+
+.icon-link--stroke svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
 }
 
 .icon-link:hover {
@@ -2102,6 +2165,19 @@ svg {
   margin-top: 32px;
   padding-top: 24px;
   border-top: 1px solid var(--line);
+}
+
+.detail-note {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 14px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
 }
 
 .js .reveal {
