@@ -73,7 +73,7 @@
           </div>
           <dl class="hero-stats reveal">
             <div><dt>Repositori publik</dt><dd>04</dd></div>
-            <div><dt>Proyek pilihan</dt><dd>05</dd></div>
+            <div><dt>Proyek pilihan</dt><dd>06</dd></div>
             <div><dt>Akun GitHub</dt><dd>01</dd></div>
           </dl>
         </div>
@@ -156,7 +156,7 @@
           <span class="section-index">02</span>
           <div>
             <p class="eyebrow">Proyek pilihan</p>
-            <h2>Lima proyek,<br>satu akun.</h2>
+            <h2>Enam proyek,<br>satu akun.</h2>
           </div>
         </div>
 
@@ -171,10 +171,11 @@
         </div>
 
         <div class="filter-bar reveal" role="group" aria-label="Filter proyek">
-          <button class="filter is-active" type="button" data-filter="all">Semua <span>05</span></button>
+          <button class="filter is-active" type="button" data-filter="all">Semua <span>06</span></button>
           <button class="filter" type="button" data-filter="mobile">Mobile <span>02</span></button>
           <button class="filter" type="button" data-filter="web">Web <span>02</span></button>
           <button class="filter" type="button" data-filter="backend">Backend <span>01</span></button>
+          <button class="filter" type="button" data-filter="video">Video <span>01</span></button>
         </div>
 
         <div class="projects" id="projects">
@@ -472,6 +473,66 @@
               <div class="detail-actions">
                 <a class="btn btn-primary" href="https://ilhamantonika.github.io/portofolio/" target="_blank" rel="noopener noreferrer">Buka situs <span aria-hidden="true">&#8599;</span></a>
                 <a class="btn btn-ghost" href="https://github.com/IlhamAntonika/portofolio" target="_blank" rel="noopener noreferrer">Buka repositori</a>
+              </div>
+            </template>
+          </article>
+
+          <article class="project reveal" data-category="video" data-project="kampuscare-ad">
+            <div class="project-cover cover--kampuscare">
+              <div class="kampus-glow" aria-hidden="true"></div>
+              <div class="kampus-phone" aria-hidden="true">
+                <video src="assets/kampuscare-ad-75s.mp4" muted loop playsinline autoplay preload="metadata"></video>
+              </div>
+              <span class="cover-badge">VIDEO &middot; 75 DETIK</span>
+              <p class="cover-caption">REMOTION &middot; REACT &middot; TTS PEREMPUAN</p>
+            </div>
+            <div class="project-body">
+              <div class="project-meta"><span>Video</span><span>2026</span><span>Proyek kuliah</span></div>
+              <h3>KampusCare &mdash; Iklan Video 75 Detik</h3>
+              <p>Iklan bergerak untuk aplikasi pelaporan fasilitas kampus dan status ruang real-time, dibangun sepenuhnya dengan kode memakai Remotion, narasi Bahasa Indonesia bersuara perempuan, dan musik latar programatik.</p>
+              <ul class="tag-list"><li>Remotion</li><li>React</li><li>TypeScript</li><li>Edge TTS</li></ul>
+              <div class="project-actions">
+                <button class="btn btn-small js-open-project" type="button">Studi kasus <span aria-hidden="true">&#8599;</span></button>
+                <a class="icon-link icon-link--stroke" href="assets/kampuscare-ad-75s.mp4" target="_blank" rel="noopener noreferrer" aria-label="Putar video KampusCare">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7M21 3l-9 9"/><path d="M10 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5"/></svg>
+                </a>
+              </div>
+            </div>
+            <template class="project-detail">
+              <div class="detail-head">
+                <div class="project-meta"><span>Video</span><span>2026</span><span>Proyek kuliah</span></div>
+                <h2>KampusCare &mdash; Iklan Video 75 Detik</h2>
+                <p class="detail-lead">Video promosi bergerak yang menceritakan masalah mahasiswa mencari ruang kelas kosong dan melaporkan fasilitas rusak, lalu memperkenalkan KampusCare sebagai solusinya. Dibuat sepenuhnya dengan kode memakai Remotion (React + TypeScript).</p>
+              </div>
+              <div class="kampus-player">
+                <video controls playsinline preload="metadata" src="assets/kampuscare-ad-75s.mp4"></video>
+              </div>
+              <div class="detail-grid">
+                <div>
+                  <h3>Yang dikerjakan</h3>
+                  <ul class="detail-list">
+                    <li>Alur naratif enam adegan: <em>hook &rarr; problem &rarr; kenalan &rarr; demo status ruang &rarr; demo lapor 1 tap &rarr; benefit &amp; CTA</em>.</li>
+                    <li>Animasi programatik: transisi antar adegan, kartu status ruang yang berubah real-time, dan alur lapor bertahap.</li>
+                    <li>Narasi Bahasa Indonesia bersuara perempuan lewat edge-tts, dipotong otomatis agar pas dengan durasi tiap adegan.</li>
+                    <li>Musik latar dibuat programatik dengan NumPy (lo-fi upbeat, 100 BPM).</li>
+                    <li>Format 9:16 vertikal 1080&times;1920, 75 detik, 30 fps &mdash; siap untuk Reels, TikTok, dan Shorts.</li>
+                  </ul>
+                </div>
+                <div>
+                  <h3>Detail teknis</h3>
+                  <dl class="detail-facts">
+                    <div><dt>Durasi</dt><dd>75 detik</dd></div>
+                    <div><dt>Resolusi</dt><dd>1080&times;1920 (9:16)</dd></div>
+                    <div><dt>Narasi</dt><dd>id-ID-GadisNeural</dd></div>
+                    <div><dt>Mesin</dt><dd>Remotion + React</dd></div>
+                  </dl>
+                  <h3>Stack</h3>
+                  <ul class="tag-list"><li>Remotion</li><li>React</li><li>TypeScript</li><li>edge-tts</li><li>NumPy</li><li>FFmpeg</li></ul>
+                </div>
+              </div>
+              <div class="detail-actions">
+                <a class="btn btn-primary" href="assets/kampuscare-ad-75s.mp4" target="_blank" rel="noopener noreferrer">Putar video <span aria-hidden="true">&#8599;</span></a>
+                <span class="detail-note">Source: projects/kampuscare-ad</span>
               </div>
             </template>
           </article>
